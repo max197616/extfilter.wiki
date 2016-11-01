@@ -15,3 +15,7 @@
     */5 * * * * root /home/max/filter/scripts/extfilter-cacti
 
 где /home/max/filter/scripts/extfilter-cacti путь к скрипту, создающему файлы для snmpd.
+
+### Cacti
+
+Установите шаблоны из contrib/exfilter_cacti.tar.gz в cacti.
