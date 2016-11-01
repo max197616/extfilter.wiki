@@ -8,3 +8,10 @@
 
 где /var/run/extfilter-stat/readers и /var/run/extfilter-stat/workers пути к файлам, созданным скриптом extfilter-cacti.
 
+### CRONTAB
+
+Добавить в crontab сторку следующего вида:
+
+    */5 * * * * root /home/max/filter/scripts/extfilter-cacti
+
+где /home/max/filter/scripts/extfilter-cacti путь к скрипту, создающему файлы для snmpd.
