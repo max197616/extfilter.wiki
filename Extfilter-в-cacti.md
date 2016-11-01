@@ -1,0 +1,8 @@
+Статистика работы ExtFilter в Cacti.
+
+На сервере с ExtFilter необходимо добавить в настройки snmpd в следующие строки:
+
+    extend  .1.3.6.1.3.1983.1.1 readers_stats /bin/cat /var/run/extfilter-stat/readers
+    extend  .1.3.6.1.3.1983.1.2 workers_stats /bin/cat /var/run/extfilter-stat/workers
+
+Где /var/run/extfilter-stat/readers и /var/run/extfilter-stat/workers пути к файлам, созданным скриптом extfilter-cacti.
