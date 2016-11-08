@@ -21,5 +21,5 @@
 Установите шаблоны из contrib/exfilter_cacti.tar.gz в cacti. Шаблоны экспортированы из cacti версии 0.8.8h.<br>
 После импорта темплейтов, проверьте, что в Data Input Methods:<br>
 ExtFilter - Reader statistics<br>
-ExtFilter - Workers statistics<br
+ExtFilter - Workers statistics<br>
 правильный путь до snmpget.
