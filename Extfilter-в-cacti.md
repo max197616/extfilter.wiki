@@ -18,4 +18,4 @@
 
 ### Cacti
 
-Установите шаблоны из contrib/exfilter_cacti.tar.gz в cacti.
+Установите шаблоны из contrib/exfilter_cacti.tar.gz в cacti. Шаблоны экспортированы из cacti версии 0.8.8h.
