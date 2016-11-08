@@ -19,3 +19,7 @@
 ### Cacti
 
 Установите шаблоны из contrib/exfilter_cacti.tar.gz в cacti. Шаблоны экспортированы из cacti версии 0.8.8h.
+После импорта темплейтов, проверьте, что в Data Input Methods:
+ExtFilter - Reader statistics
+ExtFilter - Workers statistics
+правильный путь до snmpget.
