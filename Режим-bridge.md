@@ -2,12 +2,12 @@
 
 > [port 0]
 > queues = 0,1<br>
-> type = subscriber
-> mapto = 1
+> type = subscriber<br>
+> mapto = 1<br>
 
 > [port 1]
-> queues = 0,2
-> type = network
-> mapto = 0
+> queues = 0,2<br>
+> type = network<br>
+> mapto = 0<br>
 
 В данном случае интерфейс с индексом 0 подключается к клиентам, а интерфейс с индексом 1 подключается к сети.
