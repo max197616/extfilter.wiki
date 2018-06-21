@@ -2,12 +2,12 @@
 
 > operation_mode = inline
 
-> [port 0]
+> [port 0]<br>
 > queues = 0,1<br>
 > type = subscriber<br>
 > mapto = 1<br>
 
-> [port 1]
+> [port 1]<br>
 > queues = 0,2<br>
 > type = network<br>
 > mapto = 0<br>
